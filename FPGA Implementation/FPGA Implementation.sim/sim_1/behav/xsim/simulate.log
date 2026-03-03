@@ -1,0 +1,30 @@
+Time resolution is 1 ps
+WARNING: file  could not be opened
+ *** Warning: The analog data file   for XADC instance tb_sdg_system.dut.inst_xadc.xadc_inst was not found. Use the SIM_MONITOR_FILE parameter to specify the analog data file name or use the default name: design.txt.
+
+==============================================
+ SDG Monitor System Testbench
+ DHT11 sim: Temp=28C, Humidity=45%
+ XADC: tied to 0 (MQ135=0, TDS=0)
+ Data packager interval: 5ms (SIMULATION mode)
+==============================================
+
+[200000 ns] Reset released
+[215000 ns] DHT11 start LOW detected
+[20000215000 ns] DHT11 start released
+[20030215000 ns] DHT11 responding...
+[23750215000 ns] DHT11 data sent. Waiting for packager + UART...
+
+==============================================
+ RESULTS
+==============================================
+ Temperature: 28 (expect 28)
+ Humidity:    45 (expect 45)
+ DHT valid:   1 (expect 1)
+ DHT error:   0 (expect 0)
+ Temp status: 0 (expect 0=Good)
+ Hum status:  0 (expect 0=Good)
+ Air status:  0 (expect 0=Good)
+ Water status:0 (expect 0=Good)
+==============================================
+$finish called at time : 38850215 ns : File "C:/Users/LENOVO/Downloads/Project v2/tb_sdg_system.v" Line 216

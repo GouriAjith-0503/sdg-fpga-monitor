@@ -1,0 +1,12 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:57
+C:/Users/LENOVO/Downloads/Project v2/FPGA Implementation/FPGA Implementation.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,,,,,,,
+C:/Users/LENOVO/Downloads/Project v2/data_packager.v,1771407538,verilog,,C:/Users/LENOVO/Downloads/Project v2/dht11_controller.v,,data_packager,,,,,,,,
+C:/Users/LENOVO/Downloads/Project v2/dht11_controller.v,1771407538,verilog,,C:/Users/LENOVO/Downloads/Project v2/sdg_monitor_top.v,,dht11_controller,,,,,,,,
+C:/Users/LENOVO/Downloads/Project v2/sdg_monitor_top.v,1771407538,verilog,,C:/Users/LENOVO/Downloads/Project v2/threshold_classifier.v,,sdg_monitor_top,,,,,,,,
+C:/Users/LENOVO/Downloads/Project v2/tb_sdg_system.v,1771407436,verilog,,,,tb_sdg_system,,,,,,,,
+C:/Users/LENOVO/Downloads/Project v2/threshold_classifier.v,1771407538,verilog,,C:/Users/LENOVO/Downloads/Project v2/uart_tx.v,,threshold_classifier,,,,,,,,
+C:/Users/LENOVO/Downloads/Project v2/uart_tx.v,1771407538,verilog,,C:/Users/LENOVO/Downloads/Project v2/xadc_drp.v,,uart_tx,,,,,,,,
+C:/Users/LENOVO/Downloads/Project v2/xadc_drp.v,1771407538,verilog,,C:/Users/LENOVO/Downloads/Project v2/tb_sdg_system.v,,xadc_drp,,,,,,,,

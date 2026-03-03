@@ -1,0 +1,15 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../data_packager.v" \
+"../../../../../dht11_controller.v" \
+"../../../../../sdg_monitor_top.v" \
+"../../../../../threshold_classifier.v" \
+"../../../../../uart_tx.v" \
+"../../../../../xadc_drp.v" \
+"../../../../../tb_sdg_system.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

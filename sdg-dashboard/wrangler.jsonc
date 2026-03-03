@@ -1,0 +1,17 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
+  "account_id": "a7b3a6f272489d3f9683fdf7b8f00be0",
+  "name": "sdg-dashboard",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-01-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sensor_data",
+      "database_id": "6c287724-46ab-4c03-a706-a5a4722533ca"
+    }
+  ],
+  "vars": {
+    "AUTH_KEY": "6058dabfc622a1a4e9765bffd30fc973304ee7f4cb3facf486a366812615a46d"
+  }
+}
